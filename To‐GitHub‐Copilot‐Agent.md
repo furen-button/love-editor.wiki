@@ -6,6 +6,14 @@ GitHub Copilot Agent へ行った指示で有効だったものをメモしま�
 
 ## 2025/6/1
 
+最初の設定として、React プロジェクトの作成と data/original-love.txt の配置をしました。
+
+----
+
+data/original-love.txt を「大好きだし」「大好きですし」で分けて、json 配列にするスクリプトを追加して
+
+public/split-love.json の各文字列を編集、順番入れ替え、削除できるようなサイトにして
+
 画面上部の canvas 縦418 横800 に文字列を全部つなげて表示して。
 文字列は画面端で改行して
 canvas に文字列全部映るように文字列サイズを調整して。
