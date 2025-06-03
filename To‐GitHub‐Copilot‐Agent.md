@@ -66,3 +66,5 @@ CanvasSettings も追加したフォントに対応して
 アイコン用のハートマークの svg を追加して、サイトで利用するようにして
 
 CanvasSettings のスタイルを 1 からやり直してみて
+
+EditLoveData のリグレッションテストを追加して
